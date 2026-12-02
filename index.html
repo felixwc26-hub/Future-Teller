@@ -1,0 +1,58 @@
+<!DOCTYPE html>                                                                 <!--Ovaj dokument koristi moderni HTML standard.-->
+<html lang="en">                                                                <!--Sve izmedu toga je HTML dokument.-html, lang govori koji je jezik dokumenta.-->
+<head>                                                                          <!--sadrzi informacije o stranici, a ne glavni sadrzaj koji korisnik vidi.-->
+    <meta charset="UTF-8">                                                      <!--UTF-8 je bitan jer omogucuje mnoge znakove-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">      <!--Govori pregledniku kako treba prikazati stranicu na razlicitim ekranima.-->
+
+    <title>Future Teller</title>                                                <!--odreduje naslov stranice koji se pojavljuje u kartici preglednika-->
+
+
+    <link rel="stylesheet" href="style.css">                                    <!--<link> govori da povezujemo neki vanjski resurs. , rel="stylesheet" govori Ovo je CSS stylesheet. , href="style.css" govri gdje se taj CSS nalazi.-->
+</head>
+
+<body>                                                                          <!--U body stavljamo ono sto ce korisnik vidjeti na stranici.-->
+    <header class="header">
+        <h1>Future Teller</h1>
+        <p>Karte znaju više nego što misliš...</p>
+    </header>
+
+
+    <main class="main-content">
+        
+        <div class="input-row">
+        <section class="user-question">
+            <h2>Your Question</h2>
+            <textarea id="user-question"></textarea>
+        </section>
+
+        <section class="reading-options">
+
+            <p>Odaberite koliko karata želite izvući:</p>
+
+            <button id="one-card">1 Card</button>
+            <button id="three-cards">3 Cards</button>
+            <button id="five-cards">5 Cards</button>
+
+        </section>
+        </div>
+
+        <section class="card-area">
+        </section>
+
+        
+        <section class="reading">
+            <h2>Your Reading</h2>
+            <div class="reading-result"> </div>
+        </section>
+        
+
+    </main>
+
+
+    <footer class="footer">
+        <p>Future Teller - Samo u svrhu zabave.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

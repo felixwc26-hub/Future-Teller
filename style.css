@@ -1,0 +1,332 @@
+body {
+    background: radial-gradient(
+        ellipse at top,
+        #2b1b3d 0%,
+        #160e20 45%,
+        #0b0612 100%
+    );
+    
+    min-height: 100vh;
+
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+    margin: 0;
+}
+
+
+/* ---------- HEADER ---------- */
+
+.header {
+    padding: 50px 20px 30px;
+}
+
+.header h1 {
+    font-size: 60px;
+    margin-bottom: 10px;
+
+    color: #e6c98b;
+    font-weight: normal;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px rgba(210, 170, 110, 0.25);
+}
+
+.header p {
+    font-size: 20px;
+    color: #c9b8d9;
+
+    letter-spacing: 1.5px;
+    margin-top: 15px;
+    opacity: 0.9;
+}
+
+
+/* ---------- MAIN CONTENT ---------- */
+
+.main-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.input-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+/* ---------- QUESTION ---------- */
+.user-question {
+    margin-top: 30px;
+    padding: 25px;
+
+    max-width: 650px;
+
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(198, 155, 234, 0.25);
+    border-radius: 15px;
+}
+.user-question textarea {
+    margin-top: 15px;
+    padding: 12px;
+
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(198, 155, 234, 0.25);
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 17px;
+
+    width: 100%;
+    box-sizing: border-box;
+    min-height: 100px;
+    max-height: 500px;
+    resize: vertical;
+}
+
+/* ---------- READING OPTIONS ---------- */
+
+.reading-options {
+    margin-top: 30px;
+    padding: 25px;
+
+    max-width: 650px;
+
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(198, 155, 234, 0.25);
+    border-radius: 15px;
+}
+
+.reading-options p {
+    font-size: 20px;
+}
+
+
+/* ---------- BUTTONS ---------- */
+
+button {
+    background-color: #240e3a;
+    color: white;
+    border: 2px solid #bdb55e;
+    border-radius: 20px;
+
+    font-size: 18px;
+    padding: 12px 25px;
+    transition: transform 0.3s ease;
+    margin: 8px;
+
+    cursor: pointer;
+
+    box-shadow: 0 0 20px rgba(122, 89, 41, 0.25);
+}
+
+button:hover {
+    background-color: #733ba7;
+    box-shadow: 0 0 20px rgba(182, 137, 15, 0.50);
+}
+
+
+/* ---------- CARD AREA ---------- */
+
+.card-area {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin: 40px auto;
+    width: 100%;
+}
+
+
+/* ---------- FLIP CARDS ---------- */
+
+.card-placeholder {
+    width: 180px;
+    height: 300px;
+
+    position: relative;
+    perspective: 1000px;
+
+    cursor: pointer;
+    transition: transform 0.7s ease, filter 0.5s ease;
+}
+
+/* Zajednički izgled obje strane */
+
+.card-front,
+.card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+
+    border: 2px solid #8054a8;
+    border-radius: 15px;
+
+    overflow: hidden;
+    backface-visibility: hidden;
+
+    transition: transform 1s ease;
+}
+
+/* Prednja strana - ilustracija */
+
+.card-front {
+    transform: rotateY(0deg);
+    box-shadow: 0 5px 20px rgba(128, 84, 168, 0.3);
+}
+
+.card-front img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Stražnja strana - značenje */
+
+.card-back {
+    background: linear-gradient(145deg, #241633, #100b1c);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px;
+    text-align: center;
+
+    transform: rotateY(180deg);
+    box-shadow: 0 5px 20px rgba(128, 84, 168, 0.3);
+}
+
+.card-back h3 {
+    color: #e3c5ff;
+    font-size: 21px;
+    margin-bottom: 20px;
+    font-family: Georgia, serif;
+}
+
+.card-back p {
+    color: #d5c9df;
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Okretanje karte klikom */
+
+.card-placeholder.flipped .card-front {
+    transform: rotateY(-180deg);
+}
+
+.card-placeholder.flipped .card-back {
+    transform: rotateY(0deg);
+}
+
+/* Efekt podizanja mišem */
+
+.card-placeholder:hover {
+    filter: drop-shadow(0 10px 15px rgba(160, 100, 220, 0.50));
+    transform: translateY(-10px);
+}
+/* selected */
+.card-placeholder.selected  {
+    filter: drop-shadow(0 10px 15px rgba(210, 180, 45, 0.5));
+    
+}
+.card-placeholder.selected .card-front {
+    border: 2px solid #bdb55e ;
+    border-radius: 15px;
+}
+.card-placeholder.selected .card-back {
+    border: 2px solid #bdb55e ;
+    border-radius: 15px;
+}
+
+
+/* ---------- READING ---------- */
+.reading-result {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    align-items: stretch;
+}
+
+.reading {
+    margin-top: 50px;
+}
+
+.reading h2 {
+    font-size: 32px;
+}
+
+.reading p {
+    color: #c9b8d9;
+    font-size: 18px;
+}
+
+.card-result {
+    padding: 25px;
+
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(198, 155, 234, 0.25);
+    border-radius: 15px;
+
+    margin: 0;
+}
+
+.card-result h3 {
+    font-size: 24px;
+    color: #e6c98b;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.card-result p{
+    font-size: 15px;
+    color: #ffffff;
+    line-height: 1.5;
+}
+
+.question-result {
+    padding: 25px;
+
+    max-width: 650px;
+
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(198, 155, 234, 0.25);
+    border-radius: 15px;
+
+    margin: 30px auto;
+
+    grid-column: 1 / -1;
+    max-width: none;
+    margin: 0;
+}
+
+.question-result h3 {
+    font-size: 20px;
+    color: #e6c98b;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-shadow: 0 0 20px rgba(210, 170, 110, 0.25);
+}
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+    margin-top: 80px;
+    padding: 20px;
+
+    color: #766680;
+    font-size: 14px;
+}
+@media (max-width: 600px) { /*--za mobitele--*/
+    .card-placeholder {
+        width: 150px;
+        min-height: 240px;
+    }
+
+    .card-area {
+        gap: 15px;
+    }
+}

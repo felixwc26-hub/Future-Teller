@@ -1,0 +1,135 @@
+
+[
+    {
+        "id": 0,
+        "name": "The Fool",
+        "meaning": "Novi počeci, pustolovine i hrabrost za ulazak u nepoznato.",
+        "image": "the-fool.jpg"
+    },
+    {
+        "id": 1,
+        "name": "The Magician",
+        "meaning": "Potencijal, kreativnost i sposobnost pretvaranja ideja u stvarnost.",
+        "image": "the-magician.jpg"
+    },
+    {
+        "id": 2,
+        "name": "The High Priestess",
+        "meaning": "Intuicija, unutarnja mudrost i otkrivanje skrivenih spoznaja.",
+        "image": "the-high-priestess.jpg"
+    },
+    {
+        "id": 3,
+        "name": "The Empress",
+        "meaning": "Kreativnost, rast, njegovanje i obilje.",
+        "image": "the-empress.jpg"
+    },
+    {
+        "id": 4,
+        "name": "The Emperor",
+        "meaning": "Struktura, vodstvo, stabilnost i odgovornost.",
+        "image": "the-emperor.jpg"
+    },
+    {
+        "id": 5,
+        "name": "The Hierophant",
+        "meaning": "Tradicija, učenje, vodstvo i ustaljena uvjerenja.",
+        "image": "the-hierophant.jpg"
+    },
+    {
+        "id": 6,
+        "name": "The Lovers",
+        "meaning": "Odnosi, važne životne odluke i sklad.",
+        "image": "the-lovers.jpg"
+    },
+    {
+        "id": 7,
+        "name": "The Chariot",
+        "meaning": "Odlučnost, ambicija, usredotočenost i napredak.",
+        "image": "the-chariot.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Strength",
+        "meaning": "Hrabrost, strpljenje, suosjećanje i unutarnja snaga.",
+        "image": "strength.jpg"
+    },
+    {
+        "id": 9,
+        "name": "The Hermit",
+        "meaning": "Promišljanje, samoća i potraga za unutarnjom mudrošću.",
+        "image": "the-hermit.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Wheel of Fortune",
+        "meaning": "Promjene, neočekivane prilike i životni ciklusi.",
+        "image": "wheel-of-fortune.jpg"
+    },
+    {
+        "id": 11,
+        "name": "Justice",
+        "meaning": "Pravednost, istina, ravnoteža i preuzimanje odgovornosti.",
+        "image": "justice.jpg"
+    },
+    {
+        "id": 12,
+        "name": "The Hanged Man",
+        "meaning": "Novi pogled na stvari, strpljenje i otpuštanje starih uvjerenja.",
+        "image": "the-hanged-man.jpg"
+    },
+    {
+        "id": 13,
+        "name": "Death",
+        "meaning": "Preobrazba, završeci i početak novog životnog poglavlja.",
+        "image": "death.jpg"
+    },
+    {
+        "id": 14,
+        "name": "Temperance",
+        "meaning": "Ravnoteža, umjerenost, strpljenje i sklad.",
+        "image": "temperance.jpg"
+    },
+    {
+        "id": 15,
+        "name": "The Devil",
+        "meaning": "Prepoznavanje nezdravih vezanosti i osobnih ograničenja.",
+        "image": "the-devil.jpg"
+    },
+    {
+        "id": 16,
+        "name": "The Tower",
+        "meaning": "Iznenadne promjene, otkrića i ponovno izgrađivanje temelja.",
+        "image": "the-tower.jpg"
+    },
+    {
+        "id": 17,
+        "name": "The Star",
+        "meaning": "Nada, nadahnuće, iscjeljenje i pozitivan životni smjer.",
+        "image": "the-star.jpg"
+    },
+    {
+        "id": 18,
+        "name": "The Moon",
+        "meaning": "Snovi, intuicija, nesigurnost i istraživanje nepoznatog.",
+        "image": "the-moon.jpg"
+    },
+    {
+        "id": 19,
+        "name": "The Sun",
+        "meaning": "Radost, optimizam, uspjeh i pozitivna energija.",
+        "image": "the-sun.jpg"
+    },
+    {
+        "id": 20,
+        "name": "Judgement",
+        "meaning": "Preispitivanje sebe, buđenje i važna životna spoznaja.",
+        "image": "judgement.jpg"
+    },
+    {
+        "id": 21,
+        "name": "The World",
+        "meaning": "Dovršetak, postignuće, ispunjenje i nove mogućnosti.",
+        "image": "the-world.jpg"
+    }
+]
